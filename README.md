@@ -1,7 +1,7 @@
 # 금천구 생활정보 (seoul-geumcheon)
 
-서울특별시 금천구 생활정보 사이트. 주소: `https://seosan-info.github.io/seoul-geumcheon/`
-상단 복귀 버튼은 서울권 통합 허브(`https://seosan-info.github.io/seoul/?me=1`)로 연결합니다.
+서울특별시 금천구 생활정보 사이트. 주소: `https://today-local.com/seoul-geumcheon/`
+상단 복귀 버튼은 서울권 통합 허브(`https://today-local.com/seoul/?me=1`)로 연결합니다.
 
 ## 탭 구성 (9개)
 1. 🏥 병의원·약국 — 의원·치과·한의원·약국·보건기관 (진료과·야간·일·공휴일 칩)
